@@ -50,7 +50,7 @@ Full-Stack Developer on an enterprise project- and resource-management platform.
 - Query and indexing work on large **MsSQL** hierarchies, with **Redis** caching and
   **WebSocket** push for live collaborative updates
 - Redesigned complex UI workflows for large hierarchical datasets; **95% frontend unit test coverage**
-- Azure deployments and GitLab CI pipelines, with SonarQube quality gates enforced on every merge
+- GitLab CI pipelines, with SonarQube quality gates enforced on every merge
 
 ### BMW Group — Munich, Germany 🇩🇪 · _2022 – 2023_
 
